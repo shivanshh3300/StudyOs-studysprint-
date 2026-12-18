@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/ai/generate.js": {
+      "maxDuration": 60
+    }
+  }
+}
